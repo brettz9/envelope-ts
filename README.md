@@ -1,15 +1,14 @@
-# Envelope
-[![npm](https://img.shields.io/npm/v/envelope.svg?style=flat-square)](https://npmjs.com/package/envelope)
-[![npm](https://img.shields.io/npm/l/envelope.svg?style=flat-square)](https://npmjs.com/package/envelope)
-[![npm downloads](https://img.shields.io/npm/dm/envelope.svg?style=flat-square)](https://npmjs.com/package/envelope)
-[![build status](https://img.shields.io/travis/jhermsmeier/node-envelope.svg?style=flat-square)](https://travis-ci.org/jhermsmeier/node-envelope)
+# Envelope TS
+[![npm](https://img.shields.io/npm/v/envelope-ts.svg?style=flat-square)](https://npmjs.com/package/envelope-ts)
+[![npm](https://img.shields.io/npm/l/envelope-ts.svg?style=flat-square)](https://npmjs.com/package/envelope-ts)
+[![npm downloads](https://img.shields.io/npm/dm/envelope-ts.svg?style=flat-square)](https://npmjs.com/package/envelope-ts)
 
 Envelope parses emails quite liberally into an object structure which makes it easy to work with.
 
 ## Install via [npm](https://npmjs.com)
 
 ```sh
-$ npm install --save envelope
+$ npm install --save envelope-ts
 ```
 
 ## Features
@@ -31,7 +30,7 @@ which equals roughly **215.8 mails per second**.
 
 ```javascript
 var fs = require( 'fs' )
-var Envelope = require( 'envelope' )
+var Envelope = require( 'envelope-ts' )
 
 // Read email into a buffer
 var data = fs.readFileSync( './test.eml' )

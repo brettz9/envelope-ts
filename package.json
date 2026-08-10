@@ -1,5 +1,5 @@
 {
-  "name": "envelope",
+  "name": "envelope-ts",
   "version": "2.1.0",
   "description": "Liberal email parser",
   "author": "Jonas Hermsmeier <jhermsmeier@gmail.com> (https://jhermsmeier.de)",
@@ -34,13 +34,13 @@
     "nyc": "^15.1.0",
     "typescript": "^5.3.3"
   },
-  "homepage": "https://github.com/jhermsmeier/node-envelope",
+  "homepage": "https://github.com/brettz9/envelope-ts",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jhermsmeier/node-envelope.git"
+    "url": "git+https://github.com/brettz9/envelope-ts.git"
   },
   "bugs": {
-    "url": "https://github.com/jhermsmeier/node-envelope/issues"
+    "url": "https://github.com/brettz9/envelope-ts/issues"
   },
   "engines": {
     "node": ">=8.0.0"
