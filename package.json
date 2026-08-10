@@ -24,6 +24,7 @@
     "iconv-lite": "^0.6.3"
   },
   "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
     "@types/content-disposition": "^0.5.8",
     "@types/content-type": "^1.1.8",
     "@types/mocha": "^10.0.6",
@@ -46,6 +47,7 @@
     "node": ">=8.0.0"
   },
   "scripts": {
+    "attw": "attw --pack .",
     "tsc": "tsc",
     "build": "tsc -p tsconfig-prod.json",
     "audit": "npm install --package-lock-only && npm audit; rm package-lock.json",
